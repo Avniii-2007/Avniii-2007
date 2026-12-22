@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090014" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#31105C" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#BB86FC" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#090014" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#BB86FC" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-100%" width="180%" height="300%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base neon hairline -->
+  <rect x="40" y="13" width="1120" height="2" rx="1" fill="url(#divLine)"/>
+
+  <!-- Traveling light pulse -->
+  <rect y="12.5" width="140" height="3" rx="1.5" fill="url(#pulseGrad)" filter="url(#glow)">
+    <animate attributeName="x" values="-140;1200" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Center diamond node -->
+  <g transform="translate(600, 14)">
+    <polygon points="0,-7 7,0 0,7 -7,0" fill="#090014" stroke="#00D9FF" stroke-width="1.6" filter="url(#glow)">
+      <animateTransform attributeName="transform" type="rotate" values="0;90;180;270;360" dur="10s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="0" cy="0" r="2.2" fill="#BB86FC"/>
+  </g>
+</svg>

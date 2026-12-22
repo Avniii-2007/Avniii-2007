@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Open to collaborations and building cool things">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090014"/>
+      <stop offset="50%" stop-color="#220A48"/>
+      <stop offset="100%" stop-color="#090014"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#BB86FC" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#00D9FF" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7B2CBF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#7B2CBF" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="1200" height="130" rx="16" ry="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="130" fill="url(#fBg)"/>
+
+    <!-- Animated neon waves -->
+    <path fill="url(#wave1)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
+        M0,65 Q300,25 600,65 T1200,65 L1200,130 L0,130 Z;
+        M0,65 Q300,100 600,65 T1200,65 L1200,130 L0,130 Z;
+        M0,65 Q300,25 600,65 T1200,65 L1200,130 L0,130 Z
+      "/>
+    </path>
+    <path fill="url(#wave2)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite" values="
+        M0,82 Q240,115 600,78 T1200,82 L1200,130 L0,130 Z;
+        M0,82 Q240,48 600,86 T1200,82 L1200,130 L0,130 Z;
+        M0,82 Q240,115 600,78 T1200,82 L1200,130 L0,130 Z
+      "/>
+    </path>
+
+    <text x="600" y="54" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#FFFFFF">OPEN TO IDEAS, COLLABORATIONS &amp; BUILDING COOL THINGS ✨</text>
+    <text x="600" y="84" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="2.2" fill="#DDF8FF" opacity="0.9">CURIOSITY IS MY STARTING POINT · BUILDING IS MY WAY FORWARD</text>
+    <rect x="1" y="1" width="1198" height="128" rx="16" ry="16" fill="none" stroke="#00D9FF" stroke-opacity="0.35" stroke-width="1.2"/>
+  </g>
+</svg>

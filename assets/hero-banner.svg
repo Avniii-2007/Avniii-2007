@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Avni — Computer Science &amp; AI Engineering, Robotics, Autonomous Systems">
+  <defs>
+    <!-- Deep neon space backdrop -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090014"/>
+      <stop offset="48%" stop-color="#190838"/>
+      <stop offset="100%" stop-color="#070217"/>
+    </linearGradient>
+
+    <!-- Horizon glow -->
+    <radialGradient id="horizonGlow" cx="50%" cy="62%" r="45%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.32"/>
+      <stop offset="42%" stop-color="#7B2CBF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#090014" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Corner neon nebula glows -->
+    <radialGradient id="leftGlow" cx="12%" cy="22%" r="34%">
+      <stop offset="0%" stop-color="#BB86FC" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090014" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightGlow" cx="88%" cy="28%" r="34%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090014" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Title gradient -->
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#00D9FF"/>
+      <stop offset="100%" stop-color="#BB86FC"/>
+    </linearGradient>
+
+    <!-- Accent line gradient -->
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00D9FF" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#BB86FC" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#BB86FC" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Floor grid fade -->
+    <linearGradient id="gridFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.05"/>
+      <stop offset="40%" stop-color="#00D9FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#BB86FC" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <!-- Neon soft glow filter -->
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Clip floor perspective grid below horizon -->
+    <clipPath id="floorClip">
+      <rect x="0" y="198" width="1200" height="122"/>
+    </clipPath>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="320" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base backdrop -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#leftGlow)"/>
+    <rect width="1200" height="320" fill="url(#rightGlow)"/>
+    <rect width="1200" height="320" fill="url(#horizonGlow)"/>
+
+    <!-- Subtle starfield particles -->
+    <g opacity="0.85">
+      <circle cx="95" cy="48" r="1.6" fill="#FFFFFF">
+        <animate attributeName="opacity" values="0.2;1;0.2" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="188" cy="112" r="1.2" fill="#00D9FF">
+        <animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="290" cy="42" r="1.5" fill="#BB86FC">
+        <animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="385" cy="86" r="1.0" fill="#FFFFFF">
+        <animate attributeName="opacity" values="0.8;0.15;0.8" dur="3.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="812" cy="54" r="1.5" fill="#00D9FF">
+        <animate attributeName="opacity" values="0.25;1;0.25" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="925" cy="96" r="1.2" fill="#BB86FC">
+        <animate attributeName="opacity" values="1;0.2;1" dur="4.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1040" cy="44" r="1.6" fill="#FFFFFF">
+        <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1125" cy="128" r="1.3" fill="#00D9FF">
+        <animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="510" cy="34" r="1.1" fill="#BB86FC">
+        <animate attributeName="opacity" values="0.15;0.85;0.15" dur="4.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="695" cy="30" r="1.2" fill="#00D9FF">
+        <animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Left 3D-inspired rotating orbital wireframe -->
+    <g transform="translate(175, 130)" opacity="0.58">
+      <g>
+        <ellipse cx="0" cy="0" rx="68" ry="26" fill="none" stroke="#00D9FF" stroke-width="1.3" transform="rotate(-24)"/>
+        <ellipse cx="0" cy="0" rx="68" ry="26" fill="none" stroke="#BB86FC" stroke-width="1.2" transform="rotate(36)"/>
+        <ellipse cx="0" cy="0" rx="54" ry="54" fill="none" stroke="#6E38C8" stroke-width="1" stroke-dasharray="5 5"/>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+      </g>
+      <circle cx="0" cy="0" r="5" fill="#00D9FF" filter="url(#softGlow)"/>
+      <circle r="3.5" fill="#FFFFFF" filter="url(#softGlow)">
+        <animateMotion dur="5.5s" repeatCount="indefinite" path="M -68,0 A 68,26 0 1,1 68,0 A 68,26 0 1,1 -68,0"/>
+      </circle>
+    </g>
+
+    <!-- Right 3D-inspired rotating robotic core -->
+    <g transform="translate(1025, 130)" opacity="0.58">
+      <g>
+        <polygon points="0,-58 50,-29 50,29 0,58 -50,29 -50,-29" fill="none" stroke="#BB86FC" stroke-width="1.4"/>
+        <polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19" fill="none" stroke="#00D9FF" stroke-width="1.2" stroke-dasharray="4 4"/>
+        <line x1="0" y1="-58" x2="0" y2="-38" stroke="#00D9FF" stroke-width="1"/>
+        <line x1="50" y1="-29" x2="33" y2="-19" stroke="#00D9FF" stroke-width="1"/>
+        <line x1="50" y1="29" x2="33" y2="19" stroke="#00D9FF" stroke-width="1"/>
+        <line x1="0" y1="58" x2="0" y2="38" stroke="#00D9FF" stroke-width="1"/>
+        <line x1="-50" y1="29" x2="-33" y2="19" stroke="#00D9FF" stroke-width="1"/>
+        <line x1="-50" y1="-29" x2="-33" y2="-19" stroke="#00D9FF" stroke-width="1"/>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="28s" repeatCount="indefinite"/>
+      </g>
+      <circle cx="0" cy="0" r="6" fill="#BB86FC" filter="url(#softGlow)"/>
+    </g>
+
+    <!-- 3D Perspective Synthwave Grid Floor -->
+    <g clip-path="url(#floorClip)" opacity="0.72">
+      <!-- Radial perspective lines from horizon center (600, 198) -->
+      <g stroke="url(#gridFade)" stroke-width="1.2">
+        <line x1="600" y1="198" x2="-180" y2="320"/>
+        <line x1="600" y1="198" x2="-20" y2="320"/>
+        <line x1="600" y1="198" x2="140" y2="320"/>
+        <line x1="600" y1="198" x2="300" y2="320"/>
+        <line x1="600" y1="198" x2="450" y2="320"/>
+        <line x1="600" y1="198" x2="600" y2="320"/>
+        <line x1="600" y1="198" x2="750" y2="320"/>
+        <line x1="600" y1="198" x2="900" y2="320"/>
+        <line x1="600" y1="198" x2="1060" y2="320"/>
+        <line x1="600" y1="198" x2="1220" y2="320"/>
+        <line x1="600" y1="198" x2="1380" y2="320"/>
+      </g>
+
+      <!-- Animated horizontal grid bars moving toward viewer -->
+      <g stroke="#00D9FF" fill="none">
+        <line x1="0" x2="1200" y1="198" y2="198" stroke-width="1" opacity="0.3">
+          <animate attributeName="y1" values="198;204;214;230;254;286;325" dur="3.6s" repeatCount="indefinite"/>
+          <animate attributeName="y2" values="198;204;214;230;254;286;325" dur="3.6s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.1;0.35;0.55;0.75;0.85;0.7;0" dur="3.6s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-width" values="0.8;1;1.2;1.5;1.9;2.2;2.5" dur="3.6s" repeatCount="indefinite"/>
+        </line>
+        <line x1="0" x2="1200" y1="198" y2="198" stroke-width="1" opacity="0.3">
+          <animate attributeName="y1" values="198;204;214;230;254;286;325" dur="3.6s" begin="0.9s" repeatCount="indefinite"/>
+          <animate attributeName="y2" values="198;204;214;230;254;286;325" dur="3.6s" begin="0.9s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.1;0.35;0.55;0.75;0.85;0.7;0" dur="3.6s" begin="0.9s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-width" values="0.8;1;1.2;1.5;1.9;2.2;2.5" dur="3.6s" begin="0.9s" repeatCount="indefinite"/>
+        </line>
+        <line x1="0" x2="1200" y1="198" y2="198" stroke-width="1" opacity="0.3">
+          <animate attributeName="y1" values="198;204;214;230;254;286;325" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+          <animate attributeName="y2" values="198;204;214;230;254;286;325" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.1;0.35;0.55;0.75;0.85;0.7;0" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-width" values="0.8;1;1.2;1.5;1.9;2.2;2.5" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+        </line>
+        <line x1="0" x2="1200" y1="198" y2="198" stroke-width="1" opacity="0.3">
+          <animate attributeName="y1" values="198;204;214;230;254;286;325" dur="3.6s" begin="2.7s" repeatCount="indefinite"/>
+          <animate attributeName="y2" values="198;204;214;230;254;286;325" dur="3.6s" begin="2.7s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.1;0.35;0.55;0.75;0.85;0.7;0" dur="3.6s" begin="2.7s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-width" values="0.8;1;1.2;1.5;1.9;2.2;2.5" dur="3.6s" begin="2.7s" repeatCount="indefinite"/>
+        </line>
+      </g>
+    </g>
+
+    <!-- Glowing horizon bar -->
+    <line x1="0" y1="198" x2="1200" y2="198" stroke="url(#lineGrad)" stroke-width="2" filter="url(#softGlow)"/>
+
+    <!-- Status pill above title -->
+    <g transform="translate(600, 52)">
+      <rect x="-152" y="-15" width="304" height="30" rx="15" fill="#14072B" fill-opacity="0.85" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.2"/>
+      <circle cx="-130" cy="0" r="4" fill="#00D9FF" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="6" y="4.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.6" fill="#DDF8FF">EXPLORING AI · ML · ROS · CAD</text>
+    </g>
+
+    <!-- Main glowing title -->
+    <text x="600" y="140" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="80" font-weight="800" letter-spacing="16" fill="url(#titleGrad)" filter="url(#neonGlow)">AVNI</text>
+
+    <!-- Subtitle -->
+    <text x="600" y="175" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.5" letter-spacing="3.2" fill="#E5D8FF">COMPUTER SCIENCE &amp; AI  ·  ROBOTICS  ·  AUTONOMOUS SYSTEMS</text>
+
+    <!-- Bottom tagline inside floor perspective -->
+    <text x="600" y="274" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="500" letter-spacing="1.1" fill="#E0F7FF" opacity="0.92">Not just writing code — exploring what intelligent machines can become.</text>
+
+    <!-- Minimal HUD corner brackets -->
+    <g stroke="#00D9FF" stroke-width="2" fill="none" opacity="0.72">
+      <path d="M 24 54 L 24 24 L 54 24"/>
+      <path d="M 1146 24 L 1176 24 L 1176 54"/>
+      <path d="M 24 266 L 24 296 L 54 296"/>
+      <path d="M 1146 296 L 1176 296 L 1176 266"/>
+    </g>
+
+    <!-- Outer subtle border -->
+    <rect x="1" y="1" width="1198" height="318" rx="18" ry="18" fill="none" stroke="url(#lineGrad)" stroke-width="1.6" opacity="0.65"/>
+  </g>
+</svg>
