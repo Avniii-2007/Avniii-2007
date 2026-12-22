@@ -9,7 +9,7 @@
 
 <br/>
 
-<h1>Hey there, I'm Avni! 👾</h1>
+<h1>Hey there, I'm Avni!! 👾</h1>
 
 <h3>Computer Science & AI Engineering Student</h3>
 
