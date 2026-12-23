@@ -12,14 +12,14 @@
       <h1>Hey there, I'm Avni! 👾</h1>
       <h3>Computer Science Engineering Student | Robotics Enthusiast | Developer</h3>
       <p align="center">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=520&lines=Exploring+Artificial+Intelligence+%26+ML;Building+with+Robotics+%26+ROS;Designing+3D+Systems+with+CAD;Turning+Curiosity+into+Intelligent+Hardware" alt="Typing animation"/>
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=520&lines=Exploring+Artificial+Intelligence+%26+ML;Building+with+Robotics+%26+ROS;Turning+Curiosity+into+Intelligent+Hardware" alt="Typing animation"/>
       </p>
       <p align="center">
         <b>Bridging intelligent software with machines that see, think, and move.</b>
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Focus-AI%20%C3%97%20Robotics-00D9FF?style=flat-square&labelColor=090014"/>
-        <img src="https://img.shields.io/badge/Learning-ROS%20%C2%B7%20ML%20%C2%B7%20CAD-BB86FC?style=flat-square&labelColor=090014"/>
+        <img src="https://img.shields.io/badge/Learning-ROS%20%C2%B7%20ML-BB86FC?style=flat-square&labelColor=090014"/>
         <img src="https://img.shields.io/badge/Background-Full%20Stack-31105C?style=flat-square&labelColor=090014"/>
       </p>
     </td>
@@ -39,7 +39,7 @@
 <p align="center">
   I'm a <b>B.Tech Computer Science &amp; AI Engineering</b> student fascinated by where intelligent software meets real-world hardware.
   <br/>
-  I've already explored <b>Full Stack Development</b>, and now I'm diving deeper into <b>AI/ML</b>, <b>ROS (Robot Operating System)</b>, and <b>CAD</b> for robotics &amp; autonomous systems.
+  I've already explored <b>Full Stack Development</b>, and now I'm diving deeper into <b>AI/ML</b> and <b>ROS (Robot Operating System)</b> for robotics &amp; autonomous systems.
 </p>
 
 <table align="center" width="100%">
@@ -49,7 +49,6 @@
 #### 🧠 Currently Exploring
 - Artificial Intelligence &amp; Machine Learning
 - **ROS** (Robot Operating System) &amp; autonomous pipelines
-- **CAD** &amp; 3D modeling for robotics hardware
 - Computer Vision &amp; sensor perception
 - Embedded Systems &amp; control loops
 
@@ -85,7 +84,7 @@
   </tr>
   <tr>
     <td>🔭 <b>Current Focus</b></td>
-    <td>AI / ML · ROS · CAD · Robotics &amp; Autonomous Systems</td>
+    <td>AI / ML · ROS · Robotics &amp; Autonomous Systems</td>
   </tr>
   <tr>
     <td>🤝 <b>Open To</b></td>
@@ -122,7 +121,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=00D9FF"/>
-  <img src="https://img.shields.io/badge/CAD%20%2F%203D%20Modeling-31105C?style=for-the-badge&logo=autodesk&logoColor=BB86FC"/>
   <img src="https://img.shields.io/badge/Embedded%20Systems-090014?style=for-the-badge&logo=stmicroelectronics&logoColor=00D9FF"/>
   <img src="https://img.shields.io/badge/Control%20%26%20PID-1B0638?style=for-the-badge&logoColor=FFFFFF"/>
 </p>
@@ -153,9 +151,9 @@
     <td><code>Python</code> <code>PyTorch</code> <code>OpenCV</code></td>
   </tr>
   <tr>
-    <td><b>🛰️ ROS &amp; CAD Lab</b></td>
-    <td>Learning robot simulation, modular ROS architectures, and 3D mechanical prototyping for future bots.</td>
-    <td><code>ROS</code> <code>CAD</code> <code>Linux</code></td>
+    <td><b>🛰️ ROS &amp; Robotics Lab</b></td>
+    <td>Learning robot simulation, modular ROS architectures, and autonomous robotics workflows.</td>
+    <td><code>ROS</code> <code>Linux</code></td>
   </tr>
   <tr>
     <td><b>🌐 Full Stack Web Builds</b></td>

@@ -193,11 +193,11 @@
 
     <!-- Status pill above title -->
     <g transform="translate(600, 52)">
-      <rect x="-152" y="-15" width="304" height="30" rx="15" fill="#14072B" fill-opacity="0.85" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.2"/>
-      <circle cx="-130" cy="0" r="4" fill="#00D9FF" filter="url(#softGlow)">
+      <rect x="-132" y="-15" width="264" height="30" rx="15" fill="#14072B" fill-opacity="0.85" stroke="#00D9FF" stroke-opacity="0.55" stroke-width="1.2"/>
+      <circle cx="-110" cy="0" r="4" fill="#00D9FF" filter="url(#softGlow)">
         <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
       </circle>
-      <text x="6" y="4.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.6" fill="#DDF8FF">EXPLORING AI · ML · ROS · CAD</text>
+      <text x="6" y="4.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.6" fill="#DDF8FF">EXPLORING AI · ML · ROS</text>
     </g>
 
     <!-- Main glowing title -->
