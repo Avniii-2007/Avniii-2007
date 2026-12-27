@@ -39,7 +39,7 @@
 <p align="center">
   I'm a <b>B.Tech Computer Science &amp; AI Engineering</b> student fascinated by where intelligent software meets real-world hardware.
   <br/>
-  I've already explored <b>Full Stack Development</b>, and now I'm diving deeper into <b>AI/ML</b> and <b>ROS (Robot Operating System)</b> for robotics &amp; autonomous systems.
+  I've already explored <b>Full Stack Development</b>, and now I'm diving deeper into <b>AI/ML</b>, <b>DSA</b> and <b>ROS (Robot Operating System)</b> for robotics &amp; autonomous systems.
 </p>
 
 <table align="center" width="100%">
